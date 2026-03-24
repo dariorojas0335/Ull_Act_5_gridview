@@ -1,16 +1,16 @@
 # myapp
+## Prompt
+![alt text](image.png)
 
-A new Flutter project.
+![alt text](image-1.png)
 
-## Getting Started
+![alt text](image-2.png)
+Estas imagenes son de un trabajo que hice en flutterflow, quiero hacer lo mismo pero en firebase studio (Lenguaje dart flutter), Brinda el codigo de.
 
-This project is a starting point for a Flutter application.
+## Imagenes de ejecución
 
-A few resources to get you started if this is your first Flutter project:
+![alt text](image-3.png)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+![alt text](image-4.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![alt text](image-5.png)
