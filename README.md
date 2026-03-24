@@ -5,7 +5,7 @@
 ![alt text](image-1.png)
 
 ![alt text](image-2.png)
-Estas imagenes son de un trabajo que hice en flutterflow, quiero hacer lo mismo pero en firebase studio (Lenguaje dart flutter), Brinda el codigo de.
+Estas imagenes son de un trabajo que hice en flutterflow, quiero hacer lo mismo pero en firebase studio (Lenguaje dart flutter), Brinda el codigo de la página.
 
 ## Imagenes de ejecución
 
